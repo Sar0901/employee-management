@@ -1,0 +1,59 @@
+*{
+    font-family: Roboto, sans-serif;
+}
+.auth-wrapper {
+  min-height: 100vh;
+  background-color: #f4f6f8;
+}
+
+.auth-card {
+  max-width: 420px;
+  width: 100%;
+  border-radius: 10px;
+}
+
+.auth-btn {
+  background-color: #6f42c1 !important;
+  border: none;
+}
+
+.auth-btn:hover {
+  background-color: #59339d;
+}
+.login-heading{
+    color: #673ab7;
+    font-weight: 700;
+    line-height: 1.2;
+    font-size: 1.5rem;
+}
+.forgot-pass{
+    color: #673ab7;
+    font-weight: 500;
+     line-height: 1.75;
+     font-size: 0.875rem;
+}
+.pass-weak{
+    background-color: rgb(255, 193, 7);
+    height: 8px;
+    width: 85px;
+    border-radius: 7px;
+}
+.sign-up{
+    color: #673ab7;
+    font-weight: 700;
+    line-height: 1.2;
+    font-size: 1.5rem;
+}
+.sign-in{
+    text-decoration: none;
+    color: #121926;
+}
+.sign-in:hover{
+    cursor: pointer;
+}
+.weak{
+    color: #121926;
+    font-weight: 500;
+    line-height: 1.75;
+    font-size: 0.75rem;
+}
